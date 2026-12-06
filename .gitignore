@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+venv/
+.venv/
+# Personal signature photos aur trained model GitHub pe upload nahi karte (privacy)
+dataset/*
+!dataset/.gitkeep
+model/*
+!model/.gitkeep
